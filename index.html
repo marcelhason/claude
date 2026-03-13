@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcel Hason – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">MH</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">O mne</a></li>
+        <li><a href="#skills" class="nav__link">Zručnosti</a></li>
+        <li><a href="#projects" class="nav__link">Projekty</a></li>
+        <li><a href="#contact" class="nav__link">Kontakt</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__greeting">Ahoj, volám sa</p>
+      <h1 class="hero__name">Marcel Hason</h1>
+      <h2 class="hero__title">Full-Stack Developer</h2>
+      <p class="hero__description">
+        Tvorím moderné webové aplikácie s dôrazom na čistý kód,
+        skvelý používateľský zážitok a výkon.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">Pozri projekty</a>
+        <a href="#contact" class="btn btn--outline">Kontaktuj ma</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__blob"></div>
+      <div class="hero__avatar">
+        <span>MH</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section__title">O mne</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Som vášnivý vývojár so záujmom o tvorbu elegantných digitálnych
+            riešení. Mám skúsenosti s moderným webovým vývojom od návrhu
+            až po nasadenie.
+          </p>
+          <p>
+            Keď nekódujem, rád skúmam nové technológie, čítam o dizajne
+            a hľadám inšpiráciu všade okolo seba.
+          </p>
+          <a href="#contact" class="btn btn--primary">Spolupracujme</a>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number" data-target="3">0</span>
+            <span class="stat__label">Roky skúseností</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="24">0</span>
+            <span class="stat__label">Dokončené projekty</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="12">0</span>
+            <span class="stat__label">Spokojní klienti</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="5">0</span>
+            <span class="stat__label">Ocenenia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section__title">Zručnosti</h2>
+      <div class="skills__grid">
+        <div class="skill-card">
+          <div class="skill-card__icon">🎨</div>
+          <h3 class="skill-card__title">Frontend</h3>
+          <ul class="skill-card__list">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript / TypeScript</li>
+            <li>React &amp; Next.js</li>
+            <li>Vue.js</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">⚙️</div>
+          <h3 class="skill-card__title">Backend</h3>
+          <ul class="skill-card__list">
+            <li>Node.js</li>
+            <li>Python / FastAPI</li>
+            <li>REST &amp; GraphQL</li>
+            <li>PostgreSQL / MongoDB</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">🚀</div>
+          <h3 class="skill-card__title">DevOps</h3>
+          <ul class="skill-card__list">
+            <li>Docker &amp; Kubernetes</li>
+            <li>CI/CD pipelines</li>
+            <li>AWS / GCP</li>
+            <li>Linux &amp; Bash</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">🤖</div>
+          <h3 class="skill-card__title">AI &amp; ML</h3>
+          <ul class="skill-card__list">
+            <li>Claude API</li>
+            <li>LLM integrations</li>
+            <li>Data pipelines</li>
+            <li>Prompt engineering</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section__title">Projekty</h2>
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__tag">Web App</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Live demo">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">E-Commerce Platform</h3>
+          <p class="project-card__description">
+            Plnohodnotná e-commerce platforma s platobnou bránou, správou
+            zásob a analytickým dashboardom.
+          </p>
+          <div class="project-card__tech">
+            <span>Next.js</span><span>Stripe</span><span>PostgreSQL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__tag">AI Tool</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Live demo">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">AI Chat Assistant</h3>
+          <p class="project-card__description">
+            Inteligentný chatbot integrovaný s Claude API, s pamäťou
+            konverzácie a prispôsobiteľnou osobnosťou.
+          </p>
+          <div class="project-card__tech">
+            <span>React</span><span>Claude API</span><span>Node.js</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__tag">Dashboard</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Live demo">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Analytics Dashboard</h3>
+          <p class="project-card__description">
+            Real-time analytický dashboard s interaktívnymi grafmi,
+            filtrovateľnými dátami a exportom do PDF.
+          </p>
+          <div class="project-card__tech">
+            <span>Vue.js</span><span>D3.js</span><span>FastAPI</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section__title">Kontakt</h2>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p class="contact__intro">
+            Máš projekt, na ktorom chceš spolupracovať? Alebo len chceš
+            pozdraviť? Napíš mi!
+          </p>
+          <div class="contact__details">
+            <div class="contact__item">
+              <span class="contact__icon">📧</span>
+              <a href="mailto:marcel@example.com">marcel@example.com</a>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">📍</span>
+              <span>Slovensko</span>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">💼</span>
+              <a href="#">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form__group">
+            <label for="name">Meno</label>
+            <input type="text" id="name" name="name" placeholder="Tvoje meno" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tvoj@email.sk" required />
+          </div>
+          <div class="form__group">
+            <label for="message">Správa</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tvoja správa..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Odoslať správu</button>
+          <p class="form__success" id="formSuccess">Správa odoslaná! Ozvem sa čo najskôr.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Marcel Hason. Vytvorené s ❤️</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
